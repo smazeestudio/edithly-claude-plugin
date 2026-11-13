@@ -1,7 +1,7 @@
 {
   "page_title": "Product One-Pager",
   "visual_type": "one_pager",
-  "color_theme": "ocean_deep",
+  "color_theme": "data_driven",
   "sections": [
     {
       "component_type": "jumbotron",

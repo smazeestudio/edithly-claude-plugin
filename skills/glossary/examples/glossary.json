@@ -1,7 +1,7 @@
 {
   "page_title": "ML Glossary",
   "visual_type": "glossary",
-  "color_theme": "arctic_aurora",
+  "color_theme": "data_driven",
   "sections": [
     {
       "component_type": "accordion",
