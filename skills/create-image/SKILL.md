@@ -1,6 +1,6 @@
 ---
 name: create-image
-description: "Generate an Edithly AI poster image (WebP) from raw content. Costs 4 credits."
+description: "Generate an Edithly AI poster image (WebP) from raw content."
 ---
 
 # Create an Edithly image poster

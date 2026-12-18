@@ -12,7 +12,6 @@ Use this skill when the user wants a **comparison** visual.
 Best for: Side-by-side comparisons, pros/cons, feature matrices
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

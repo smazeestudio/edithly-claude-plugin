@@ -12,7 +12,6 @@ Use this skill when the user wants a **cheatcode** visual.
 Best for: Programming syntax, CLI commands, API references, formulas
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

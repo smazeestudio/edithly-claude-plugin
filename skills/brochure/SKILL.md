@@ -12,7 +12,6 @@ Use this skill when the user wants a **brochure** visual.
 Best for: Product landing page, service pitch, conversion-focused content
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

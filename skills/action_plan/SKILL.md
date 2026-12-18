@@ -12,7 +12,6 @@ Use this skill when the user wants a **action_plan** visual.
 Best for: Implementation roadmaps, sprint plans, next-step playbooks
 
 Display modes: scroll
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

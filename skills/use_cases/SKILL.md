@@ -12,7 +12,6 @@ Use this skill when the user wants a **use_cases** visual.
 Best for: Product scenarios, persona workflows, how-to-apply guides
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

@@ -12,7 +12,6 @@ Use this skill when the user wants a **mindmap** visual.
 Best for: Topic overviews, concept relationships, brainstorming
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

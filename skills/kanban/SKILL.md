@@ -12,7 +12,6 @@ Use this skill when the user wants a **kanban** visual.
 Best for: Task boards, workflow columns, project status
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

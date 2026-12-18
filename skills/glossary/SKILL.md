@@ -12,7 +12,6 @@ Use this skill when the user wants a **glossary** visual.
 Best for: Term definitions, acronyms, concept explanations
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

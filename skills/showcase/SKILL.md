@@ -12,7 +12,6 @@ Use this skill when the user wants a **showcase** visual.
 Best for: Skills portfolio, project highlights, professional profile
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process
