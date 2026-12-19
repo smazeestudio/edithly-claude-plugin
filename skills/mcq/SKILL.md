@@ -12,7 +12,6 @@ Use this skill when the user wants a **mcq** visual.
 Best for: Formal quizzes, practice tests, assessment sets
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

@@ -6,7 +6,6 @@
    - Sales GTM: also pass `playbook_slug` + prospect fields
    - Or `create_image` / `create_solvesheet`
 4. Optional: `get_visual`, `update_visual`, `export_visual`
-5. `get_credit_balance` when needed
 
 Never invent URLs or visual ids.
 Never hand-build `design_json` sections for `create_visual`.

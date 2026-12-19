@@ -12,7 +12,6 @@ Use this skill when the user wants a **presentation** visual.
 Best for: Slide decks, talks, training material
 
 Display modes: presentation
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

@@ -15,5 +15,5 @@ When to use: user says "solve this", "worked example", "solvesheet", "show the m
 or pastes an exam question / homework problem.
 When NOT to use: dense reference of facts with no problem to solve → cheatcode.
 
-Tool call: create_solvesheet(content, question) — costs 1 credit. Omit save_path unless
+Tool call: create_solvesheet(content, question). Omit save_path unless
 the user asks to save locally.

@@ -12,7 +12,6 @@ Use this skill when the user wants a **one_pager** visual.
 Best for: Sales collateral, executive summaries, product overviews
 
 Display modes: one_page, board
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

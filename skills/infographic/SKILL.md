@@ -12,7 +12,6 @@ Use this skill when the user wants a **infographic** visual.
 Best for: Stats-heavy content, comparisons, process summaries
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

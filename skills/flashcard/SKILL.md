@@ -12,7 +12,6 @@ Use this skill when the user wants a **flashcard** visual.
 Best for: MCQ quizzes, vocabulary, definitions, Q&A study cards
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

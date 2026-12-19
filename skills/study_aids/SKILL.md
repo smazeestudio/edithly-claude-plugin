@@ -12,7 +12,6 @@ Use this skill when the user wants a **study_aids** visual.
 Best for: Digital study workbook with overview, explanation, recall, practice, and review
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

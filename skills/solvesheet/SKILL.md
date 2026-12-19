@@ -12,7 +12,6 @@ Use this skill when the user wants a **solvesheet** visual.
 Best for: Worked solutions, exam problems, step-by-step derivations
 
 Display modes: one_page
-Cost: 1 credit(s)
 Render tool: `create_solvesheet`
 
 ## Process
@@ -36,7 +35,7 @@ Content rules:
 When to use: user says "solve this", "worked example", "solvesheet", "show the method"
 When NOT to use: dense reference of facts with no problem to solve → cheatcode
 
-Tool call: create_solvesheet(content, question) — costs 1 credit.
+Tool call: create_solvesheet(content, question).
 
 ## Rules
 

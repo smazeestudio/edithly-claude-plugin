@@ -12,7 +12,6 @@ Use this skill when the user wants a **question_paper** visual.
 Best for: Formal exams, worksheets, competitive test papers
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

@@ -14,4 +14,4 @@ Content rules:
 When to use: user says "create an image", "make a poster", "generate a picture"
 When NOT to use: user wants structured PDF with sections → use create_visual() instead
 
-Tool call: create_image(page_title, content) — costs 4 credits. Omit save_path unless user asks to save locally.
+Tool call: create_image(page_title, content). Omit save_path unless user asks to save locally.

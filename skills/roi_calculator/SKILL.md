@@ -12,7 +12,6 @@ Use this skill when the user wants a **roi_calculator** visual.
 Best for: Business value models, cost savings, investment justification
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

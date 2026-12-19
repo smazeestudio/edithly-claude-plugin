@@ -12,7 +12,6 @@ Use this skill when the user wants a **image** visual.
 Best for: Visual poster, cheatsheet image
 
 Display modes: one_page
-Cost: 4 credit(s)
 Render tool: `create_image`
 
 ## Process
@@ -39,7 +38,7 @@ Content rules:
 When to use: user says "create an image", "make a poster", "generate a picture"
 When NOT to use: user wants structured PDF with sections → use create_visual() instead
 
-Tool call: create_image(page_title, content) — costs 4 credits. Omit save_path unless user asks to save locally.
+Tool call: create_image(page_title, content). Omit save_path unless user asks to save locally.
 
 ## Rules
 

@@ -12,7 +12,6 @@ Use this skill when the user wants a **case_study** visual.
 Best for: Customer stories, problem-solution narratives, proof points
 
 Display modes: scroll
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process

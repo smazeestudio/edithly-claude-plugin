@@ -12,7 +12,6 @@ Use this skill when the user wants a **timeline_story** visual.
 Best for: Historical events, project milestones, chronological facts
 
 Display modes: scroll, one_page
-Cost: 1 credit(s)
 Render tool: `create_visual`
 
 ## Process
