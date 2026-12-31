@@ -17,4 +17,3 @@ Use when the user asks to download, export, or convert a visual to PDF/PNG.
 
 - Default `output_format` is `pdf`.
 - HTML is available via `html_url` / `view_url` from `get_visual` when present.
-- Image posters (`webp`) come from `create_image`, not this skill.

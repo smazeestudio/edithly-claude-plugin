@@ -17,7 +17,7 @@ Turn conversations and content into interactive visuals.
 - Case studies
 - Use cases
 - Action plans
-- Brochures, glossaries, study aids, kanban boards, and AI poster images
+- Brochures, glossaries, study aids, and kanban boards
 
 ## Installation
 
@@ -67,7 +67,7 @@ Make a cheatcode sheet for Docker CLI.
 
 ## How it works
 
-Edithly skills guide Claude to call the shared Edithly MCP tools (`get_visual_types`, `get_visual_schema`, `create_visual`, `create_image`, `update_visual`, `export_visual`, and related helpers). Visuals open in Edithly via a shareable link after generation.
+Edithly skills guide Claude to call the shared Edithly MCP tools (`get_visual_types`, `get_visual_schema`, `create_visual`, `update_visual`, `export_visual`, and related helpers). Visuals open in Edithly via a shareable link after generation.
 
 ## Layout
 
